@@ -7,7 +7,7 @@
    * Anti-tip
 
 * Auton
-   * Stories
+   * [Stories](https://github.com/frc-862/glitch/wiki/Auton-Stories)
    * Path Finding
    * Vision
 
