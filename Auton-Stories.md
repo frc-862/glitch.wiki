@@ -14,3 +14,18 @@ Drive Team Selections
       * Position Robot directly inline with switch on correct side
       * If neither switch/scale are on its side, will cross behind switch to go to scale (assumes alliance partner will get far side scale)
       * More complicated path options, needs good write up for alliance expectations
+
+Auto detects red/blue alliance and adjusts if necessary (not sure adjustments will be necessary)
+
+Stretch Goal - Second Power Cube
+* Switch
+   * After going to switch
+   * get second power cube from corner
+   * head for scale
+* Scale
+   * After scale
+   * Collect power cube, nearest switch corner
+   * If same side switch, deposit in switch
+   * if far side switch, deposit in scale
+* Points
+   * Follow switch/scale rules depending upon which options was selected by initial logic
