@@ -8,3 +8,5 @@
 - [ ] Backup Controllers
 - [ ] Backup Drivestation
 - [ ] "CSA USB Drive"
+- [ ] Backup Cameras
+
